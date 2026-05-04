@@ -1,0 +1,536 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital@0;1&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: 'Lora', serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+:root{
+    --main-color:rgb(240, 209, 168);
+    --text-color:black;
+    --bg-color: white;
+}
+
+body{
+    background-color: var(--main-color);
+    height: 2200px;
+}
+/*navbar*/
+
+header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 30px;
+    padding-bottom: 20px;
+    transition: 0.5s;
+    z-index: 1;
+}
+
+header .logo{
+    font-size: 2.3rem;
+    color: black;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    column-gap: 2rem;
+}
+.navbar li{
+    position: relative;
+}
+.navbar a{
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-color);
+}
+.navbar a::after{
+    content: "";
+    width: 0%;
+    height: 2px;
+    background-color: var(--text-color);
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    transition: 0.5s;
+}
+.navbar a:hover::after{
+    width: 100%;
+    transition: 0.5s;
+}
+
+/*home cover section*/
+.container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    min-height: 550px;
+}
+.container img{
+   width: 90%;
+   height: 85%;
+   border-radius: 20px;
+   position: absolute;
+   object-fit: cover;
+   opacity: 0.7;
+   z-index: -1;
+}
+.hometext{
+  margin-top: 6rem;
+  margin-right: 700px;
+}
+.hometext span{
+    font-weight: 600;
+    padding-bottom: 50px;
+}
+.hometext h1{
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-shadow: 5px 5px 5px rgb(142, 125, 125);
+    margin-bottom: 3rem;
+}
+.hometext .btn{
+    background-color: rgb(189, 114, 17);
+    padding: 0.5rem 4rem;
+    color: var(--text-color);
+    border-radius: 5px;
+    transition: 0.5s;
+}
+.hometext .btn:hover{
+    background-color:rgb(245, 141, 6);
+}
+
+/*choose room*/
+.heading{
+    max-width: 968px;
+    padding-top: 70px;
+    padding-bottom: 0px;
+    margin: 10px auto 10px auto;
+    font-size: 1.2rem;
+    border-bottom: 1px solid black;
+}
+.room-container{
+    max-width: 999px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(180px,auto));
+    margin: 0px auto 0px auto;
+    gap: 1rem;
+}
+.room .room-img{
+    width: 100%;
+    height: 220px;
+}
+.room .room-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+.room .room-img img:hover{
+    transform: translateY(-10px);
+    filter: brightness(1.1);
+    box-shadow: 5px 5px 1px 1px rgb(236, 187, 123);
+}
+/*booking form*/
+.content{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+}
+.content label{
+    display: block;
+    margin: 20px 30px;
+    font-size: 20px;
+    font-weight: 700;
+}
+.content .user-input{
+    width: 80%;
+    margin: 0px 25px;
+    border-radius: 5px;
+    border: 1px solid var(--text-color);
+}
+.box{
+    display: flex;
+    justify-content:space-between;
+}
+.detil .detil-group{
+    display: flex;
+    flex-direction: column;
+}
+.detil h2{
+    margin-top: 50PX;
+    margin-left: 150px;
+    margin-bottom: 20PX;
+}
+.detil .detil-group .name{
+    width: 100%;
+    height: 2rem;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    margin: 15px;
+    margin-left: 100PX;
+    font-size: 15px;
+}
+.detil .detil-group .email{
+    width: 100%;
+    height: 2rem;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    margin: 15px;
+    margin-left: 100PX;
+    font-size: 15px;
+}
+.detil .detil-group .phone{
+    width: 100%;
+    height: 2rem;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    margin: 15px;
+    margin-left: 100PX;
+    font-size: 15px;
+}
+form{
+    width: 30%;
+    margin-top: 20px;
+    margin-right: 500px;
+}
+textarea {
+    width: 100%;
+    height: 160px;
+    padding: 10px 10px;
+    box-sizing: border-box;
+    border: none;
+    background-color:var(--bg-color);
+    font-size: 15px;
+    border-radius: 10px;
+    resize: none;
+}
+.submit-btn{
+  background-color: rgb(189, 114, 17);
+  color: var(--text-color);
+  font-size: 1.1rem;
+  font-weight: 400;
+  margin-top: 60px;
+  margin-left: 380px;
+  padding: 10px 70px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.submit-btn:hover{
+    background-color:rgb(245, 141, 6);
+}
+
+/*footer*/
+.footer{
+    margin-top: 150px;
+    display: flex;
+    justify-content: space-between;
+}
+.footer .logo-header{
+    font-size: 1.2rem;
+    color: var(--text-color);
+}
+.social{
+    display: flex;
+    gap: 1rem;
+    font-size: 2rem;
+}
+.social .bx{
+    color: var(--text-color);
+    transition: 0.5s;
+}
+.social .bx:hover{
+    transform: scale(1.1);
+    filter: brightness(1.1);
+    font-size: 2.1rem;
+}
+
+
+/*reponsive*/
+
+@media (max-width:1310px){
+    .box{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        row-gap: 0.5rem;
+    }
+    .detil .detil-group .name{
+        width: 40%;
+        margin-left: 100PX;
+    }
+    .detil .detil-group .email{
+        width: 40%;
+        margin-left: 100PX;
+    }
+    .detil .detil-group .phone{
+        width: 40%;
+        margin-left: 100PX;
+    }
+    form{
+        width: 30%;
+        margin-top: 20px;
+        margin-left: 100px;
+    }
+    .hometext{
+        margin-top: 6rem;
+        margin-right: 500px;
+    }
+    .submit-btn{
+        margin-top: 50px;
+        margin-left: 200px;
+    }
+}
+
+@media (max-width:1090px){
+    .hometext{
+        margin-top: 6rem;
+        margin-right: 300px;
+    }
+    .room-container{
+        margin: 100px;
+    }
+    .heading{
+        max-width: 900px;
+        margin: 20rem 6rem 0rem 6rem;
+        margin-bottom: 1rem;
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width:880px){
+    .hometext{
+        margin-top: 5rem;
+        margin-right: 200px;
+    }
+}
+
+@media (max-width:790px){
+    .content label{
+        margin: 20px 30px;
+        font-size: 18px;
+        font-weight: 700;
+    }
+    .content .user-input{
+        width: 60%;
+    }
+
+}
+
+@media (max-width:764px){
+    .content label{
+        margin: 15px 30px;
+        font-size: 17px;
+        font-weight: 600;
+    }
+    .content .user-input{
+        width: 40%;
+    }
+    .hometext{
+        margin-top: 4rem;
+        margin-right: 150px;
+    }
+    .hometext span{
+        font-weight: 500;
+    }
+    .hometext h1{
+        font-size: 1.2rem;
+    }
+    .hometext .btn{
+        padding: 0.3rem 3rem;
+    }
+    .submit-btn{
+        margin-top: 30px;
+        margin-left: 150px;
+        font-size: 1rem;
+        font-weight: 300;
+        padding: 10px 50px;
+    }
+}
+
+@media (max-width:756px){
+    .content label{
+        margin: 20px 30px;
+        font-size: 20px;
+        font-weight: 600;
+    }
+    .content .user-input{
+        width: 50%;
+    }
+    .content{
+       display: flex;
+       flex-direction: column;
+    }
+    .detil h2{
+        margin-left: 100px;
+    }
+}
+
+@media (max-width:676px){
+    .hometext{
+        margin-top: 4rem;
+        margin-right: 180px;
+    }
+    .hometext h1{
+        font-size: 1.2rem;
+        font-weight: 600;
+    }
+    .hometext .btn{
+        padding: 0.3rem 2rem;
+    }
+    .heading{
+        margin: 23rem 3rem 1rem 3rem;
+        margin-bottom: 0rem;
+        font-size: 1rem;
+    }
+    .footer .logo-header{
+        font-size: 1rem;
+    }
+    .social{
+        font-size: 1.7rem;
+    }
+    .navbar{
+        column-gap: 1rem;
+    }
+    .navbar a{
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width:646px){
+    .hometext h1{
+        font-size: 1rem;
+    }
+}
+
+@media (max-width:560px){
+    .hometext h1{
+        font-size: 0.8rem;
+    }
+    .hometext .btn{
+        padding: 0.3rem 1.5rem;
+    }
+    .navbar a{
+        font-size: 0.7rem;
+    }
+    .content label{
+        font-size: 15px;
+    }
+    .detil h2{
+        font-size: 1.2rem;
+    }
+    .submit-btn{
+        margin-top: 20px;
+        margin-left: 120px;
+        font-size: 0.8rem;
+    }
+    .footer .logo-header{
+        font-size: 0.8rem;
+    }
+    .social{
+        font-size: 1.5rem;
+    }
+    header .logo{
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width:495px){
+    .hometext h1{
+        font-size: 0.7rem;
+    }
+    .hometext .btn{
+        font-size: 0.7rem;
+    }
+    .submit-btn{
+        margin-top: 20px;
+        margin-left: 110px;
+        font-size: 0.6rem;
+        padding: 8px 30px;
+    }
+}
+@media (max-width:450px){
+    .hometext h1{
+        font-size: 0.5rem;
+    }
+    .navbar a{
+        font-size: 0.6rem;
+    }
+}
+@media (max-width:401px){
+    .hometext h1{
+        font-size: 0.4rem;
+    }
+    header .logo{
+       font-size: 0px;
+    }
+    .social{
+        font-size: 1.1rem;
+    }
+    .footer .logo-header{
+        font-size: 0.6;
+    }
+}
+@media (max-width:350px){
+    .hometext h1{
+        font-size: 0.3rem;
+    }
+    .hometext .btn{
+        font-size: 0.5rem;
+    }
+    header .logo{
+       display: none;
+    }
+    .navbar a{
+        font-size: 0.5rem;
+    }
+    .content label{
+        font-size: 12px;
+    }
+    .detil h2{
+        font-size: 1rem;
+        margin-left: 80px;
+    }
+    .detil .detil-group .name{
+        width: 40%;
+        margin-left: 80PX;
+    }
+    .detil .detil-group .email{
+        width: 40%;
+        margin-left: 80PX;
+    }
+    .detil .detil-group .phone{
+        width: 40%;
+        margin-left: 80PX;
+    }
+    form{
+        width: 50%;
+        margin-left: 80px;
+    }
+    .social{
+        font-size: 0.9rem;
+    }
+    .footer .logo-header{
+        font-size: 0.6rem;
+    }
+    .room-container{
+        margin: 60px;
+    }
+}
+@media (max-width:310px){
+    .hometext h1{
+        font-size: 0.2rem;
+    }
+}
+
+
